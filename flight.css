@@ -59,7 +59,7 @@
 .scene { height: 100svh; min-height: 0; }
 .top-status { position: absolute; left: 50%; transform: translateX(-50%); }
 .brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border: 0; background: transparent; }
-.brand-jet { width: 24px; height: 24px; object-fit: contain; transform: rotate(45deg); filter: drop-shadow(0 0 7px #62d7ee70); }
+.brand-jet { width: 24px; height: 24px; object-fit: contain; filter: drop-shadow(0 0 7px #62d7ee70); }
 .header-channel { display: flex; align-items: center; gap: 9px; color: #adbcc0; font: 9px var(--mono); letter-spacing: .14em; }
 .header-channel b { color: var(--cyan); font-weight: 500; }
 .channel-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 8px #ffb9788c; }
