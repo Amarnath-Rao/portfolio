@@ -89,14 +89,22 @@
 @media (max-width: 480px) {
   .scene { height: 100svh; min-height: 0; }
   .scene-label { top: 12%; }
-  .hero-copy { top: 21%; }
+  .hero-copy { top: 21%; max-width: 88%; }
+  .hero-copy h1 { font-size: clamp(40px, 12vw, 50px); }
   .hero-copy h1 .hero-title-line { margin-top: 18px; font-size: .58em; }
-  .scene .jet-wrap { top: 55%; width: min(75vw, 360px); }
-  .flight-hud { bottom: 112px; }
-  .flight-controls { bottom: 43px; display: grid; grid-template-columns: repeat(2, max-content); column-gap: 14px; row-gap: 6px; font-size: 6px; }
+  .hero-copy p { max-width: 270px; }
+  .mission-marker,
+  .radar { display: none; }
+  .scene .jet-wrap { top: 57%; width: min(88vw, 340px); }
+  .flight-hud { bottom: 104px; }
+  .flight-controls { bottom: 61px; display: grid; grid-template-columns: repeat(2, max-content); column-gap: 14px; row-gap: 6px; font-size: 6px; }
   .control-group { gap: 3px; padding-right: 4px; margin-right: 4px; }
   .keycap { width: 15px; height: 15px; font-size: 8px; }
   .game-active .hud-center { display: flex; max-width: 55%; font-size: 6px; }
   .game-active .hud-right { display: none; }
-  .scroll-cue { display: flex; bottom: 14px; left: 50%; right: auto; font-size: 7px; }
+  .scroll-cue { display: flex; bottom: 20px; left: 50%; right: auto; font-size: 7px; }
+}
+@media (max-width: 360px) {
+  .mission-cards { grid-template-columns: 1fr; }
+  .mission-card { min-height: 145px; }
 }
